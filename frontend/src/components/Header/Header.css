@@ -1,0 +1,238 @@
+/* src/components/Header/Header.css */
+
+/* Base header styling */
+.header {
+  width: 100%;
+  background: linear-gradient(90deg, #7b2ff7, #f107a3);
+  border-bottom: 0;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  font-family: Arial, sans-serif;
+  color: #fff;
+}
+
+/* Top Bar */
+.top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+}
+
+/* Logo */
+.logo a {
+  font-size: 22px;
+  font-weight: bold;
+  color: #ffffff;
+  text-decoration: none;
+  letter-spacing: 1px;
+}
+
+/* Search + Offer container */
+.search-offer-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex: 1;
+  max-width: 600px;
+  margin: 0 20px;
+}
+
+/* Search bar */
+.search-bar {
+  flex: 1;
+  display: flex;
+}
+
+.search-bar input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid rgba(255,255,255,0.25);
+  background: rgba(255,255,255,0.2);
+  color: #fff;
+  border-radius: 999px 0 0 999px;
+  outline: none;
+  font-size: 14px;
+}
+
+.search-bar button {
+  padding: 10px 16px;
+  background-color: rgba(255,255,255,0.2);
+  color: #fff;
+  border: none;
+  border-radius: 0 999px 999px 0;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.search-bar button:hover {
+  background-color: rgba(255,255,255,0.3);
+}
+
+/* Offer dropdown */
+.offer-selection {
+  position: relative;
+}
+
+.offer-btn {
+  padding: 10px 14px;
+  background-color: rgba(255,255,255,0.18);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.28);
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.offer-dropdown {
+  position: absolute;
+  top: 110%;
+  left: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+  z-index: 200;
+}
+
+.offer-dropdown a {
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  transition: background-color 0.2s;
+}
+
+.offer-dropdown a:hover {
+  background-color: #f5f5f5;
+}
+
+/* Top right section */
+.top-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.top-right .btn {
+  padding: 8px 14px;
+  background-color: rgba(255,255,255,0.18);
+  color: #fff;
+  border-radius: 4px;
+  text-decoration: none;
+  font-size: 14px;
+  transition: background 0.3s ease;
+}
+
+.top-right .btn:hover {
+  background-color: rgba(255,255,255,0.3);
+}
+
+/* Profile dropdown */
+.profile {
+  position: relative;
+  cursor: pointer;
+}
+
+.profile-text {
+  margin-right: 5px;
+}
+
+.profile-dropdown {
+  position: absolute;
+  top: 110%;
+  right: 0;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  display: flex;
+  flex-direction: column;
+  min-width: 160px;
+  z-index: 200;
+}
+
+.profile-dropdown p {
+  padding: 10px 15px;
+  margin: 0;
+  font-weight: bold;
+  color: #444;
+  border-bottom: 1px solid #eee;
+}
+
+.profile-dropdown a {
+  padding: 10px 15px;
+  text-decoration: none;
+  color: #333;
+  transition: background-color 0.2s;
+}
+
+.profile-dropdown a:hover {
+  background-color: #f5f5f5;
+}
+
+/* Hamburger for mobile */
+.hamburger {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* Navigation Bar */
+.nav-bar {
+  background: linear-gradient(90deg, #ede9fe, #e9d5ff);
+  border-top: 1px solid rgba(124,58,237,0.2);
+}
+
+.nav-bar ul {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  padding: 10px 0;
+  margin: 0;
+  list-style: none;
+}
+
+.nav-bar ul li a {
+  color: #5b21b6;
+  font-size: 15px;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-bar ul li a:hover {
+  color: #7c3aed;
+}
+
+/* Responsive */
+@media (max-width: 900px) {
+  .search-offer-container {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+    max-width: 100%;
+  }
+}
+
+@media (max-width: 768px) {
+  .top-bar {
+    padding: 12px 20px;
+  }
+
+  .nav-bar ul {
+    flex-direction: column;
+    display: none;
+  }
+
+  .nav-bar.open ul {
+    display: flex;
+  }
+
+  .hamburger {
+    display: block;
+  }
+}
